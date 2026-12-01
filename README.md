@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/counter-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/counter_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Dark Studio` `Stats` `Counters` `Voice Channels` `Server`
 
 ## 🚀 Setup
