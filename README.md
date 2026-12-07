@@ -2,7 +2,7 @@
 
 > Creates a category of locked voice channels that show live server numbers: members, boosts, channels and roles. One command to set up and one to remove; it refreshes every 10 minutes within Discord's rate limits, and every number is read without privileged intents.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/counter-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/counter_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/counter-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/counter_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -40,6 +40,6 @@ node index.js
 ينشئ لك كاتيجوري فيها رومات صوتية مقفولة تعرض أرقام السيرفر وتتحدث تلقائياً: عدد الأعضاء، البوستات، الرومات، والرتب. أمر واحد للإنشاء وأمر للحذف، ويحدّث كل 10 دقائق بما يناسب حدود ديسكورد، وكل الأرقام تنقرأ بدون Intents خاصة.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/counter-bot/releases)
